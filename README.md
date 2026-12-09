@@ -49,6 +49,28 @@ find help.
 
 Development started in October 2026 and has gone through about 30 released iterations (current: P0.6.34).
 
+## Built with AI coding tools
+
+The whole game was written with AI coding assistants. The released versions were built with ChatGPT, and development
+is now moving to Claude Code. My role was the one a product lead plays on a small team:
+
+- **Set the question and the rules.** I decided what the game is about, which statistics count as evidence, and what
+  the game must never do with a sensitive subject. Those rules were written down for the AI to follow on every task.
+- **Ship small and often.** Each of the roughly 30 iterations was a playable release. I played it, wrote down what
+  felt wrong, and turned that into the next task.
+- **Make the AI prove its work.** Changes had to pass the automated tests (about 1,275), end-to-end browser flows and
+  10,000-life distribution checks before release. Every statistic carries its source and year, so data claims can
+  be checked rather than trusted.
+- **Keep the human gate.** Nothing went to the public site without my explicit approval.
+
+What I learned: AI tools make it possible to build something this large without a team, but the work moves from
+writing code to deciding, checking and saying no.
+
+## What's next
+
+A pixel-art visual novel in a different genre, built with a team of Claude Code agents for writing, design, testing
+and review, with me as producer. It is in the design stage.
+
 ## Status and limits
 
 This is a research prototype. Survival and cause-of-death inputs follow official tables, but the combined effects of
@@ -65,5 +87,9 @@ The source code is in a private repository. This repository is a public overview
 동네, 집안 형편이 출발 조건이 되고, 공부·일·관계·이사·재정을 거쳐 나이 들어 갑니다. 출생 지역 비중, 생명표,
 사망원인 같은 국가 통계를 출처와 함께 사용하며, 마지막에는 한국의 자살사망과 남겨진 사람들의 삶, 필요한 도움을
 돌아봅니다.
+
+게임 전체를 AI 코딩 도구로 만들었습니다. 출시 버전은 ChatGPT로 만들었고, 지금은 Claude Code로 옮기고 있습니다.
+저는 무엇을 만들지와 지켜야 할 규칙을 정하고, 약 30번의 출시마다 직접 플레이해 다음 작업을 정하고, 자동 테스트와
+출처 기록으로 AI의 작업을 검증하는 역할을 맡았습니다.
 
 [게임 바로 하기](https://eyeopen-korea.pages.dev/)
